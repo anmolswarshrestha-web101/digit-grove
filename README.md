@@ -59,3 +59,10 @@ The automated tests use a local mock puzzle service and do not require the live 
 ## Understanding the code
 
 For an account-registration walkthrough, follow the request through `public/js/app.js`, `public/js/api.js`, `server.py`, `app/auth.py` and `app/db.py`. Make sure you understand each part and can explain it in your own words before presenting the project.
+
+## Acknowledgements and references
+
+- **AI assistance:** parts of this project were designed and written with help from Claude (Anthropic's AI assistant), as allowed by the CIS046-3 brief. Each source file carries an acknowledgement comment at the top. I tested the project myself and can explain how each part works.
+- **Puzzle data:** Marc Conrad's Banana API, https://marcconrad.com/uob/banana/doc.php (University of Bedfordshire). Puzzles are fetched by `app/banana.py`.
+- **Libraries:** only the Python standard library is used on the server and plain JavaScript in the browser, so there are no third-party packages to reference.
+- **Own work:** *(edit this line to list the parts you wrote yourself, for example the layout, the scoring rules or specific files.)*
