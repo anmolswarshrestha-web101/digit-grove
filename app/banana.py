@@ -1,3 +1,4 @@
+# Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 """Interoperability: adapter for Marc Conrad's Banana API (University of Bedfordshire).
 
 The API answers a plain HTTPS GET with JSON:

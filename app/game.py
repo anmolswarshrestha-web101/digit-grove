@@ -1,3 +1,4 @@
+# Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 """Game engine: a game has 5 rounds. Each round is one Banana puzzle, answered with a digit 0-9.
 
 Scoring (done on the server, never in the browser):

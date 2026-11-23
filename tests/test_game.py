@@ -1,3 +1,4 @@
+# Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 """Automated tests (standard library unittest). Run from the project folder:  python -m unittest discover tests -v"""
 import http.cookiejar
 import http.server

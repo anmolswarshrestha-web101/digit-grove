@@ -1,3 +1,4 @@
+// Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 // Same-origin API client. Gives useful diagnostics instead of a vague "Request failed".
 async function api(method, url, body) {
   const opts = { method, credentials: 'same-origin', headers: { 'X-Requested-With': 'fetch' } };

@@ -1,3 +1,4 @@
+# Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 """Event-driven server design: a small publish/subscribe bus.
 
 Code that does something (login, answer a puzzle ...) only *emits* an event.

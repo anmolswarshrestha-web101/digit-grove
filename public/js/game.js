@@ -1,3 +1,4 @@
+// Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 // Digit Grove - game screen (event driven: clicks, key presses, timer ticks, server replies).
 const TIME_LIMIT = 30;
 const game = { challenge: null, locked: true, timer: null, deadline: 0, seconds: TIME_LIMIT, retry: null };

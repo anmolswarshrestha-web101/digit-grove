@@ -1,3 +1,4 @@
+# Acknowledgement: parts of this file were designed and written with help from Claude (Anthropic's AI assistant). The author tested the code and can explain it. Puzzles come from Marc Conrad's Banana API (https://marcconrad.com/uob/banana/doc.php).
 """SQLite database (Python standard library: sqlite3). Every query uses ? placeholders."""
 import os
 import sqlite3
