@@ -9,7 +9,7 @@ function setAuthMode(mode) {
   const registering = mode === 'register';
   $('.auth-shell').classList.toggle('register-mode', registering);
   $('#password').minLength = registering ? 8 : 1;
-  $('#authEyebrow').textContent = registering ? 'JOIN THE PUZZLE SPACE' : 'YOUR PUZZLE SPACE';
+  $('#authEyebrow').textContent = registering ? 'Join the puzzle space' : 'Your puzzle space';
   $('#authTitle').textContent = registering ? 'Create your account' : 'Welcome back';
   $('#authIntro').textContent = registering ? 'Set up your player profile and start solving.' : 'Sign in to pick up where you left off.';
   $('#passwordHint').textContent = registering ? 'At least 8 characters' : 'Your password';
