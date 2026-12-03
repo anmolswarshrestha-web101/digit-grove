@@ -71,6 +71,7 @@ $('#modeRegister').addEventListener('click', () => setAuthMode('register'));
 $('#authForm').addEventListener('submit', e => { e.preventDefault(); submitAuth(authMode); });
 $('#showpw').addEventListener('change', e => { $('#password').type = e.target.checked ? 'text' : 'password'; });
 $('#nav').addEventListener('click', e => { if (e.target.dataset.page) showPage(e.target.dataset.page); });
+$('#heroPlay').addEventListener('click', () => $('#startGame').click());
 $('#logout').addEventListener('click', async () => {
   await api('POST', '/api/logout');
   bus.emit('auth:logout');

@@ -246,3 +246,215 @@ tr.you td:last-child { border-radius: 0 10px 10px 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+
+/* =========================================================
+   DIGIT GROVE — CLEAN BANANA THEME
+   No stock photos, character art, or unrelated imagery.
+   ========================================================= */
+:root {
+  --banana: #f4d34f;
+  --banana-light: #ffe98a;
+  --banana-deep: #b28b1c;
+  --grove: #142219;
+  --grove-deep: #0b140e;
+  --grove-card: #1b2a20;
+  --grove-line: #354638;
+  --grove-text: #f4f3e9;
+  --grove-muted: #b2bba9;
+}
+body {
+  background: var(--grove-deep);
+  color: var(--grove-text);
+}
+.top {
+  background: #0c1710;
+  border-bottom: 1px solid var(--grove-line);
+  backdrop-filter: blur(10px);
+}
+.bar { min-height: 72px; }
+.brand { color: #fff; }
+.brand-mark { box-shadow: 0 4px 14px #f4d34f25; }
+.tab {
+  color: #c1c8b9;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  font-size: .78rem;
+}
+.tab:hover { background: #223327; color: #fff; }
+.tab.on {
+  color: var(--banana);
+  background: #1b2a20;
+  box-shadow: inset 0 -2px 0 var(--banana);
+}
+button.ghost { color: #f4f3e9; border-color: #465747; }
+button.ghost:hover { background: #223327; border-color: var(--banana); }
+main.wrap { width: min(1160px, 100% - 40px); padding-top: 28px; }
+
+/* Simple, brand-led hero: typography and banana-yellow accent only. */
+.banana-hero {
+  position: relative;
+  min-height: 390px;
+  margin: 0 0 30px;
+  padding: clamp(34px, 6vw, 66px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border: 1px solid #394b39;
+  border-radius: 8px;
+  background: linear-gradient(115deg, #17271c 0%, #203322 58%, #17251a 100%);
+  box-shadow: 0 18px 42px #0003;
+}
+.banana-hero::after {
+  content: "";
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 1px solid #f4d34f2c;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.banana-hero-copy { position: relative; z-index: 1; max-width: 650px; }
+.banana-hero .eyebrow {
+  color: var(--banana);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+}
+.banana-hero h1 {
+  margin: 15px 0 14px;
+  color: #fff;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: .98;
+  letter-spacing: -.045em;
+}
+.banana-hero h1 span { color: var(--banana); }
+.banana-hero p {
+  max-width: 500px;
+  margin: 0;
+  color: #c3cdbf;
+  font-size: 1.04rem;
+  line-height: 1.7;
+}
+.banana-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  min-width: 174px;
+  margin-top: 25px;
+  padding: 15px 23px;
+  border: 0;
+  border-bottom: 3px solid var(--banana-deep);
+  border-radius: 4px;
+  background: var(--banana);
+  color: #172015;
+  font-weight: 850;
+  letter-spacing: .1em;
+  cursor: pointer;
+  transition: transform .18s ease, background .18s ease;
+}
+.banana-play:hover { background: var(--banana-light); transform: translateY(-2px); }
+.banana-play span { font-size: 1.25rem; }
+.banana-accent {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 clamp(120px, 19vw, 220px);
+  width: clamp(120px, 19vw, 220px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 1px solid #f4d34f70;
+  border-radius: 50%;
+  background: #f4d34f0c;
+  color: var(--banana);
+}
+.banana-accent::before, .banana-accent::after {
+  content: "";
+  position: absolute;
+  inset: 13%;
+  border: 1px solid #f4d34f45;
+  border-radius: 50%;
+}
+.banana-accent::after { inset: 27%; border-color: #f4d34f35; }
+.banana-accent span {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -.1em;
+}
+.banana-hero-foot {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 22px;
+  border-top: 1px solid #ffffff18;
+  color: #aebba9;
+  font-size: .64rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+
+/* Consistent restrained banana/forest styling across existing app panels. */
+.panel {
+  background: linear-gradient(145deg, #1b2a20, #142219);
+  border: 1px solid #354638;
+  border-radius: 7px;
+  box-shadow: 0 12px 30px #0002;
+}
+.panel h2, .panel h3 { color: #f4f3e9; }
+.muted, .lbl { color: var(--grove-muted); }
+.rules li { background: #223327; border-left-color: var(--banana); color: #eef0e7; }
+.hud > div, .stats > div, .cards > div {
+  background: #223327;
+  border: 1px solid #354638;
+}
+.hud > div:last-child { background: #3b351c; }
+.puzzle { background: #223327; border-color: var(--banana-deep); }
+.timebar { background: #344638; }
+#timeFill { background: linear-gradient(90deg, var(--banana-deep), var(--banana)); }
+table { color: #f0f1e8; }
+th { color: var(--banana); }
+td, th { border-bottom-color: #354638; }
+.log li { border-bottom-color: #354638; color: #f0f1e8; }
+#toast { background: var(--banana); color: #172015; }
+
+/* Account views use the same restrained palette. */
+.auth-shell { background: var(--grove-deep); }
+.auth-visual { background-color: #142219; }
+.auth-side { color: var(--grove-text); }
+.auth-heading h2 { color: #fff; }
+.auth-note { color: var(--grove-muted); }
+.auth-switch { background: #223327; }
+.mode-btn { color: #c1c8b9; }
+.mode-btn.active { background: #354638; color: #fff; }
+input[type=text], input[type=password], input:not([type]) {
+  background: #17271c;
+  color: #fff;
+  border-color: #465747;
+}
+.field label:not(.check) { color: #eef0e7; }
+.field-label-row span, .check { color: var(--grove-muted); }
+
+@media (max-width: 700px) {
+  .bar { flex-wrap: wrap; gap: 10px; padding: 12px 0; }
+  #nav { order: 3; width: 100%; margin: 0; justify-content: space-between; }
+  .tab { padding: 9px 10px; font-size: .7rem; }
+  .acct { gap: 8px; }
+  main.wrap { width: min(100% - 24px, 1160px); padding-top: 16px; }
+  .banana-hero { min-height: 440px; padding: 34px 22px 76px; }
+  .banana-hero-copy { max-width: 100%; }
+  .banana-accent { position: absolute; right: -42px; top: 22px; opacity: .22; }
+  .banana-hero h1 { font-size: clamp(2.6rem, 12vw, 4rem); }
+  .banana-hero-foot { padding: 11px 14px; font-size: .55rem; letter-spacing: .07em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
